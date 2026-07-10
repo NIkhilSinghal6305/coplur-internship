@@ -1,0 +1,3 @@
+{'customer_id': 1, 'name': 'John', 'email': 'john@test.com'}
+{'customer_id': 2, 'name': 'Alice', 'email': 'alice@test.com'}
+{'customer_id': 3, 'name': 'Bob', 'email': 'bob@test.com'}

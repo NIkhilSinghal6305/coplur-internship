@@ -1,0 +1,15 @@
+person1 = {
+    "name": "Alice",
+    "age": 30,
+    "city": "New York"
+}
+person2 = {
+    "name": "Bob",
+    "age": 25,
+    "city": "Los Angeles"
+}
+person3 = { 
+    "name": "Charlie",
+    "age": 35,
+    "city": "Chicago"
+}
